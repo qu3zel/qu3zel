@@ -18,8 +18,8 @@
 
 ```yaml
 name:      Rüzgar
-role:      Software Development Student (1st Year)
-language:  C++
+role:      First year of Software Development in Bulent Ecevit University
+language:  C++, Py
 focus:     Win32 API, Native Windows Utilities
 ```
 
