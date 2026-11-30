@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:111e2e,100:1a3347&height=185&section=header&text=R%C3%BCzgar&fontSize=44&fontColor=f1f5f9&fontAlignY=38&desc=Software%20Development%20Student%20%E2%80%A2%20C%2B%2B&descSize=16&descAlignY=58&descColor=94a3b8&animation=fadeIn" alt="Rüzgar" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:111e2e,100:1a3347&height=185&section=header&text=Greetings,%20I%27m%20R%C3%BCzgar&fontSize=38&fontColor=f1f5f9&fontAlignY=38&desc=Software%20Development%20Student%20%E2%80%A2%20C%2B%2B&descSize=16&descAlignY=58&descColor=94a3b8&animation=fadeIn" alt="Greetings, I'm Rüzgar" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&width=480&lines=Software+Development+Student+(1st+Year);Building+Native+Windows+Tools+in+C%2B%2B;Lightweight+%E2%80%A2+Fast+%E2%80%A2+Zero+Bloat" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&width=480&lines=Software+Development+Student+(1st+Year);Building+Native+Windows+Tools+in+C%2B%2B;How+about+a+round+of+Gwent%3F" alt="Typing SVG" />
 </p>
 
 <p align="center">
