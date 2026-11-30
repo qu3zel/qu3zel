@@ -33,11 +33,14 @@ First-year Software Development student focused on **C++** and building lightwei
   <img src="https://skillicons.dev/icons?i=cpp,git,github,vscode" alt="Stack" />
 </p>
 
-| Area | Details |
-| :--- | :--- |
-| **Language** | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) |
-| **Platform** | Win32 API · GDI / GDI+ · Native Windows Desktop |
-| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) |
+<p align="center">
+  <img src="https://img.shields.io/badge/C%2B%2B-132238?style=flat-square&logo=cplusplus&logoColor=38bdf8" alt="C++" />
+  <img src="https://img.shields.io/badge/Win32_API-132238?style=flat-square&logoColor=38bdf8" alt="Win32 API" />
+  <img src="https://img.shields.io/badge/GDI%2FGDI%2B-132238?style=flat-square&logoColor=38bdf8" alt="GDI+" />
+  <img src="https://img.shields.io/badge/Git-132238?style=flat-square&logo=git&logoColor=38bdf8" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-132238?style=flat-square&logo=github&logoColor=38bdf8" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS_Code-132238?style=flat-square" alt="VS Code" />
+</p>
 
 ---
 
@@ -45,31 +48,26 @@ First-year Software Development student focused on **C++** and building lightwei
 
 <p align="center">
   <a href="https://github.com/qu3zel/redstonesp">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=qu3zel&repo=redstonesp&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=94a3b8&border_color=1e293b" alt="redstonesp" />
+    <img src="assets/card_redstonesp.svg" alt="redstonesp" width="405" />
   </a>
   &nbsp;
   <a href="https://github.com/qu3zel/MoriaS">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=qu3zel&repo=MoriaS&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=94a3b8&border_color=1e293b" alt="MoriaS" />
+    <img src="assets/card_morias.svg" alt="MoriaS" width="405" />
   </a>
 </p>
 
-| Project | Stack | Description |
-| :--- | :--- | :--- |
-| [redstonesp](https://github.com/qu3zel/redstonesp) | C++17 · Win32 | Single-file, zero-dependency Minecraft Java Server Manager for Windows ([Live Demo](https://qu3zel.github.io/redstonesp/)) |
-| [MoriaS](https://github.com/qu3zel/MoriaS) | Windows | Minimalist, Doors of Durin themed system-tray sleep & shutdown timer |
-
 ---
 
-### GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=qu3zel&show_icons=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=94a3b8&border_color=1e293b" alt="GitHub Stats" height="165" />
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=qu3zel&layout=compact&bg_color=0d1117&title_color=38bdf8&text_color=94a3b8&border_color=1e293b" alt="Most Used Languages" height="165" />
-</p>
+### GitHub Activity
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=qu3zel&background=0d1117&border=1e293b&ring=38bdf8&fire=38bdf8&currStreakNum=f1f5f9&sideNums=f1f5f9&currStreakLabel=38bdf8&sideLabels=94a3b8&dates=64748b&stroke=1e293b" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/qu3zel?style=for-the-badge&color=0d1117&labelColor=132238&logo=github&logoColor=38bdf8" alt="Followers" />
+  &nbsp;
+  <img src="https://img.shields.io/github/stars/qu3zel?affiliations=OWNER&style=for-the-badge&color=0d1117&labelColor=132238&logo=github&logoColor=38bdf8" alt="Total Stars" />
 </p>
 
 <p align="center">

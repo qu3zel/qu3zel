@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="405" height="150" viewBox="0 0 405 150" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="405" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#131c2b"/>
+      <stop offset="100%" stop-color="#0b1018"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="405" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#1e293b" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ef4444" stop-opacity="0.30"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="403.5" height="148.5" rx="14" fill="url(#bg)" stroke="url(#rim)" stroke-width="1.2"/>
+  <line x1="20" y1="1.5" x2="385" y2="1.5" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+
+  <!-- Icon Box -->
+  <rect x="20" y="20" width="38" height="38" rx="10" fill="#ef4444" fill-opacity="0.14" stroke="#ef4444" stroke-opacity="0.38" stroke-width="1"/>
+  <g transform="translate(27, 27)">
+    <rect x="2" y="3" width="20" height="7" rx="2" stroke="#f87171" stroke-width="1.7"/>
+    <rect x="2" y="14" width="20" height="7" rx="2" stroke="#f87171" stroke-width="1.7"/>
+    <circle cx="6.5" cy="6.5" r="1.2" fill="#f87171"/>
+    <circle cx="6.5" cy="17.5" r="1.2" fill="#f87171"/>
+    <line x1="11" y1="6.5" x2="18" y2="6.5" stroke="#fca5a5" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="11" y1="17.5" x2="18" y2="17.5" stroke="#fca5a5" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Title & Tag -->
+  <text x="70" y="36" fill="#f1f5f9" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="0.2">redstonesp</text>
+  <text x="70" y="53" fill="#64748b" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">qu3zel / redstonesp</text>
+
+  <rect x="305" y="23" width="80" height="22" rx="11" fill="#ef4444" fill-opacity="0.12" stroke="#ef4444" stroke-opacity="0.32" stroke-width="1"/>
+  <text x="345" y="38" text-anchor="middle" fill="#fca5a5" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">C++17 · Win32</text>
+
+  <!-- Description -->
+  <text x="20" y="84" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">Lightweight, single-file, zero-dependency Minecraft</text>
+  <text x="20" y="102" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">Java Server Manager for Windows with live telemetry.</text>
+
+  <!-- Footer -->
+  <line x1="20" y1="118" x2="385" y2="118" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="26" cy="133" r="4" fill="#f34b7d"/>
+  <text x="36" y="137" fill="#94a3b8" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">C++</text>
+  <text x="385" y="137" text-anchor="end" fill="#38bdf8" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">View on GitHub →</text>
+</svg>
