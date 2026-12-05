@@ -51,6 +51,12 @@ First-year Software Development student focused on **C++** and building lightwei
     <img src="assets/card_redstonesp.svg" alt="redstonesp" width="405" />
   </a>
   &nbsp;
+  <a href="https://github.com/qu3zel/OBELISK">
+    <img src="assets/card_obelisk.svg" alt="OBELISK" width="405" />
+  </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/qu3zel/MoriaS">
     <img src="assets/card_morias.svg" alt="MoriaS" width="405" />
   </a>
