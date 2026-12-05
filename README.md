@@ -60,6 +60,10 @@ First-year Software Development student focused on **C++** and building lightwei
   <a href="https://github.com/qu3zel/MoriaS">
     <img src="assets/card_morias.svg" alt="MoriaS" width="405" />
   </a>
+  &nbsp;
+  <a href="https://github.com/qu3zel/VEIL">
+    <img src="assets/card_veil.svg" alt="VEIL" width="405" />
+  </a>
 </p>
 
 ---
