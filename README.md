@@ -66,6 +66,16 @@ First-year Software Development student focused on **C++** and building lightwei
   </a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/qu3zel/LATCH">
+    <img src="assets/card_latch.svg" alt="LATCH" width="405" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/qu3zel/ECHO">
+    <img src="assets/card_echo.svg" alt="ECHO" width="405" />
+  </a>
+</p>
+
 ---
 
 ### GitHub Activity
