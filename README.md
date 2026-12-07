@@ -76,6 +76,12 @@ First-year Software Development student focused on **C++** and building lightwei
   </a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/qu3zel/RIME">
+    <img src="assets/card_rime.svg" alt="RIME" width="405" />
+  </a>
+</p>
+
 ---
 
 ### GitHub Activity
